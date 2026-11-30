@@ -13,9 +13,10 @@ than relying only on its training data.
 
 ## Project status
 
-This repository currently contains only this README. Application code,
-infrastructure, dependency definitions, and runnable examples have not yet been
-added. There are no build, run, or test commands available.
+This repository contains starter notebooks for setup, RAG, agentic RAG, graph
+RAG, and multimodal RAG. They currently contain introductory text only.
+Application code, infrastructure, dependency definitions, and runnable examples
+have not yet been added. There are no build, run, or test commands available.
 
 ## Intended workflow
 
@@ -39,3 +40,22 @@ Set-Location retrieval-augmented-generation-with-microsoft-foundry-iq
 
 Azure resource requirements, authentication instructions, and execution steps
 will be documented here when an implementation is available.
+
+## Scope skill
+
+Use `/scope` followed by repository-relative files, folders, or glob patterns
+to restrict which files the agent may change:
+
+```text
+/scope src, tests/**/*.py, "docs/user guide.md"
+Your task prompt goes here.
+```
+
+You can also send the scope first and the task in the next message. Files
+outside the allowlist may be read, but changing them requires your approval.
+A new `/scope` replaces the previous allowlist; it otherwise lasts for the
+task and its follow-ups. For folders that do not exist yet, include a trailing
+slash. This is an instruction-based restriction, not a filesystem sandbox.
+
+The repository skill lives in `.github/skills/scope/SKILL.md`. If it is not
+available yet, start a new session to load it.
