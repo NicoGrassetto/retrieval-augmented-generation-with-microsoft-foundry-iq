@@ -1,0 +1,5 @@
+name: rag-course
+
+infra:
+  provider: bicep
+  path: ./infra
