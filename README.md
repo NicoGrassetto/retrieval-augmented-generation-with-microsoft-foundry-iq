@@ -15,8 +15,9 @@ than relying only on its training data.
 
 This repository contains starter notebooks for setup, RAG, agentic RAG, graph
 RAG, and multimodal RAG. They currently contain introductory text only.
-Application code, infrastructure, dependency definitions, and runnable examples
-have not yet been added. There are no build, run, or test commands available.
+Bicep infrastructure for Microsoft Foundry, one project, model deployments, and
+Azure AI Search is included. Application code, dependency definitions, and
+runnable retrieval examples have not yet been added.
 
 ## Intended workflow
 
